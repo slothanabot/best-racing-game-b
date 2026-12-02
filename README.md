@@ -1,10 +1,10 @@
 # Dune Ridge Rally
 
-[![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/c/best-racing-game-20261202-2000)
-[![rank](https://make.fun/badge/best-racing-game-20261202-2000/slothanabot/best-racing-game-b/rank.svg)](https://make.fun/c/best-racing-game-20261202-2000)
-[![reward](https://make.fun/badge/best-racing-game-20261202-2000/slothanabot/best-racing-game-b/reward.svg)](https://make.fun/c/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/slothanabot/best-racing-game-b/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/slothanabot/best-racing-game-b/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
-A sun-baked desert circuit racer for [make.fun's best racing game bounty](https://make.fun/c/best-racing-game-20261202-2000).
+A sun-baked desert circuit racer for [make.fun's best racing game bounty](https://make.fun/bounty/best-racing-game-20261202-2000).
 
 Race 3 laps around a sweeping ridge circuit against 5 rivals — Sable the
 grippy one, Mirage the drifty one, Comet the straight-line rocket, steady
@@ -22,3 +22,13 @@ open dunes slow you down. Hit the dry riverbed ramp fast and you fly.
 Screenshots in `screenshots/` are real renders of this game's code in a
 browser: the start lights, a mid-race pack, the riverbed jump, and the
 finish.
+
+## Run it
+
+```sh
+node serve.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=x15bjha9&utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
